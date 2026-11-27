@@ -23,7 +23,7 @@ jobs:
         with:
           project_id: ${{ vars.GCP_PROJECT_ID }}
 
-            - name: Deploy Cloud Function (Storage Trigger)
+      - name: Deploy Cloud Function (Storage Trigger)
         run: |
           gcloud functions deploy process_file \
             --gen2 \
@@ -42,4 +42,3 @@ jobs:
             --entry-point http_hello_world \
             --region us-central1 \
             --allow-unauthenticated
-
